@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather API</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .header{
+            padding: 20px;
+            text-align: center;
+            background-color: #0e1743;
+            color: #ffffff;
+        }
+        #box{
+            width: max-content;
+            height: auto;
+            margin-top: 2rem;
+            margin: 10px;
+            padding: 10px;
+            border: 1px solid black;
+        }
+        button{
+            margin-top: 2rem;
+            margin-left: 38rem;
+            padding: 10px;
+            padding-left: 30px;
+            padding-right: 30px;
+            border: 1px solid #0e1743;
+            border-radius: 20px;
+            background: #0e1743;
+            color: #ffffff;
+            font-size: 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="header">Weather API</h1>
+    
+    <button onclick="fetchData()">Click</button>
+    <div id="main"></div>
+    <script src="app.js"></script>
+</body>
+</html>
